@@ -16,16 +16,18 @@
 
 ---
 
-## 📅 Tra cứu nhanh Lịch Vạn Niên hôm nay
+## 📅 Tra cứu nhanh Lịch Vạn Niên & AQI hôm nay
 
-- 🌙 **[Lịch Âm hôm nay](https://thoitietviet.cloud.run/lich-am-hom-nay)** — Ngày Âm lịch, Can Chi, Ngũ Hành & Hoàng Đạo
-- ✨ **[Xem ngày tốt xấu hôm nay](https://thoitietviet.cloud.run/xem-ngay-tot-xau)** — Hướng xuất hành Hỷ Thần & Tài Thần
-- ⏰ **[Giờ Hoàng Đạo hôm nay](https://thoitietviet.cloud.run/gio-hoang-dao-hom-nay)** — 6 khung giờ đẹp xuất hành, khởi sự
+- 🌙 **[Lịch Âm hôm nay](https://thoitietviet.cloud.run/lich-am-hom-nay)** — Ngày Âm lịch, bảng 7 ngày tới, Can Chi & Hoàng Đạo
+- ✨ **[Xem ngày tốt xấu hôm nay](https://thoitietviet.cloud.run/xem-ngay-tot-xau)** — Danh sách ngày Hoàng Đạo đẹp 14 ngày tới & hướng xuất hành
+- ⏰ **[Giờ Hoàng Đạo hôm nay](https://thoitietviet.cloud.run/gio-hoang-dao-hom-nay)** — Chi tiết 12 khung giờ Tý → Hợi trong ngày
+- 🗓️ **[Lịch Vạn Niên 2027 Đinh Mùi](https://thoitietviet.cloud.run/lich-van-nien-2027)** — Bảng các ngày lễ lớn & lịch nghỉ lễ Việt Nam 2027
 - 🧧 **[Đếm ngược Tết Nguyên Đán Đinh Mùi 2027](https://thoitietviet.cloud.run/dem-nguoc-tet-2027)**
+- 🌫️ **[Chỉ số AQI & Bụi mịn PM2.5 hôm nay](https://thoitietviet.cloud.run/chi-so-aqi-hom-nay)** — Bảng xếp hạng không khí các đô thị lớn Việt Nam
 
 ---
 
-## 🌦️ Dự báo Thời tiết các Tỉnh / Thành phố tiêu biểu
+## 🌦️ Dự báo Thời tiết 63 Tỉnh Thành (7 ngày tới)
 
 | Miền Bắc | Miền Trung & Tây Nguyên | Miền Nam |
 |---|---|---|
@@ -34,7 +36,7 @@
 | [Thời tiết Quảng Ninh](https://thoitietviet.cloud.run/thoi-tiet/quang-ninh) | [Thời tiết Khánh Hòa (Nha Trang)](https://thoitietviet.cloud.run/thoi-tiet/khanh-hoa) | [Thời tiết Bà Rịa – Vũng Tàu](https://thoitietviet.cloud.run/thoi-tiet/ba-ria-vung-tau) |
 | [Thời tiết Bắc Ninh](https://thoitietviet.cloud.run/thoi-tiet/bac-ninh) | [Thời tiết Lâm Đồng (Đà Lạt)](https://thoitietviet.cloud.run/thoi-tiet/lam-dong) | [Thời tiết Kiên Giang (Phú Quốc)](https://thoitietviet.cloud.run/thoi-tiet/kien-giang) |
 
-*(Xem đầy đủ 63 tỉnh thành & bản đồ radar trực tiếp tại [https://thoitietviet.cloud.run/](https://thoitietviet.cloud.run/) hoặc [Sitemap](https://thoitietviet.cloud.run/sitemap.xml).)*
+*(Xem đầy đủ **[Thời tiết 63 tỉnh thành Việt Nam](https://thoitietviet.cloud.run/thoi-tiet)**, bản đồ radar trực tiếp tại [https://thoitietviet.cloud.run/](https://thoitietviet.cloud.run/) hoặc [Sitemap 72 trang](https://thoitietviet.cloud.run/sitemap.xml).)*
 
 ---
 
